@@ -39,6 +39,7 @@ correções de segurança de 2026-09-23 já estão commitadas (`19fff0e`, `a2213
 | [09-avisos-do-sistema.md](09-avisos-do-sistema.md) | Revisão aditiva (2026-10-26): lembretes e notificações do Eliza chegam ao atendente como aviso (contexto, sem pausar) — pré-registro por hash, campo `aviso` no encaminhamento |
 | [10-treino-do-atendente.md](10-treino-do-atendente.md) | Painel (2026-10-27): página para o dono/admin treinar o atendente do sola-agens (ensaios, perfil de estilo, versões, notas, prévia). Não toca a API de Autoatendimento |
 | [11-agenda-visivel.md](11-agenda-visivel.md) | Revisão aditiva (2026-11-07): `organization_settings.agenda_visivel_dias` (0 = agenda fechada) para atendente e `/marcar`, erro `AGENDA_FECHADA`, motivo `triagem`, `x-atendente-agenda`, modo triagem no sola-agens |
+| [12-aviso-agenda-fechada.md](12-aviso-agenda-fechada.md) | Revisão aditiva (2026-12-01): agenda fechada até uma data (reabre sozinha), aviso às clientes e modo de triagem (`todas`/`cadastradas`/`nenhuma`) em `organization_settings`; `politica.agendaFechada` no contexto; recado no `/marcar` e no sola-agens |
 
 ## 1. A fronteira (o que "desmembrado" significa aqui)
 
