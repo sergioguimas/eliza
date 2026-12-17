@@ -161,8 +161,10 @@ export async function processDoctorDailySummaries() {
       reminder_morning_sent_at,
       professional:professionals(name, phone),
       customer:customers(name),
-      settings:organization_settings(msg_doctor_daily_summary),
-      organization:organizations!inner(is_demo)
+      organization:organizations!inner(
+        is_demo,
+        settings:organization_settings(msg_doctor_daily_summary)
+      )
     `)
     .gte("start_time", startDay.toISOString())
     .lte("start_time", endDay.toISOString())
@@ -217,7 +219,8 @@ export async function processDoctorDailySummaries() {
       }`
     })
 
-    const settings = normalizeRelation(firstAppointment.settings)
+    const organization = normalizeRelation(firstAppointment.organization)
+    const settings = normalizeRelation(organization?.settings)
     const template = settings?.msg_doctor_daily_summary
     const professionalName = professional?.name ?? "profissional"
     const appointmentsText = lines.join("\n")

@@ -7,6 +7,11 @@ e este projeto adere ao [Versionamento Semântico](https://semver.org/lang/pt-BR
 
 ## [Não publicado]
 
+### Corrigido
+
+- O resumo diário da agenda, enviado por WhatsApp aos profissionais às 7h, falhava todos os dias na consulta e nunca
+  era enviado. A consulta foi corrigida.
+
 ## [1.4.1] - 2026-11-11
 
 ### Corrigido
